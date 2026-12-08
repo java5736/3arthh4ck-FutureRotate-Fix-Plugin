@@ -1,0 +1,64 @@
+{
+  "mappings": {
+    "dev/rotatefix/mixin/MixinEntityPlayerSP": {
+      "onUpdateWalkingPlayer": "Lnet/minecraft/client/entity/EntityPlayerSP;func_175161_p()V",
+      "Lnet/minecraft/client/entity/EntityPlayerSP;getEntityBoundingBox()Lnet/minecraft/util/math/AxisAlignedBB;": "Lnet/minecraft/client/entity/EntityPlayerSP;func_174813_aQ()Lnet/minecraft/util/math/AxisAlignedBB;"
+    },
+    "dev/rotatefix/mixin/MixinRenderLivingBase": {
+      "doRender(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderLivingBase;func_76986_a(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V",
+      "Lnet/minecraft/entity/EntityLivingBase;prevRenderYawOffset:F": "Lnet/minecraft/entity/EntityLivingBase;field_70760_ar:F",
+      "Lnet/minecraft/entity/EntityLivingBase;renderYawOffset:F": "Lnet/minecraft/entity/EntityLivingBase;field_70761_aq:F",
+      "Lnet/minecraft/entity/EntityLivingBase;prevRotationYawHead:F": "Lnet/minecraft/entity/EntityLivingBase;field_70758_at:F",
+      "Lnet/minecraft/entity/EntityLivingBase;rotationYawHead:F": "Lnet/minecraft/entity/EntityLivingBase;field_70759_as:F",
+      "Lnet/minecraft/entity/EntityLivingBase;prevRotationPitch:F": "Lnet/minecraft/entity/EntityLivingBase;field_70127_C:F",
+      "Lnet/minecraft/entity/EntityLivingBase;rotationPitch:F": "Lnet/minecraft/entity/EntityLivingBase;field_70125_A:F"
+    },
+    "dev/rotatefix/mixin/MixinLayerCape": {
+      "doRenderLayer(Lnet/minecraft/client/entity/AbstractClientPlayer;FFFFFFF)V": "Lnet/minecraft/client/renderer/entity/layers/LayerCape;func_177141_a(Lnet/minecraft/client/entity/AbstractClientPlayer;FFFFFFF)V",
+      "Lnet/minecraft/client/entity/AbstractClientPlayer;prevRenderYawOffset:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70760_ar:F",
+      "Lnet/minecraft/client/entity/AbstractClientPlayer;renderYawOffset:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70761_aq:F"
+    },
+    "dev/rotatefix/mixin/MixinRenderPlayer": {
+      "doRender(Lnet/minecraft/client/entity/AbstractClientPlayer;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderPlayer;func_76986_a(Lnet/minecraft/client/entity/AbstractClientPlayer;DDDFF)V",
+      "Lnet/minecraft/client/renderer/entity/RenderLivingBase;doRender(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderLivingBase;func_76986_a(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V",
+      "applyRotations(Lnet/minecraft/client/entity/AbstractClientPlayer;FFF)V": "Lnet/minecraft/client/renderer/entity/RenderPlayer;func_77043_a(Lnet/minecraft/client/entity/AbstractClientPlayer;FFF)V",
+      "Lnet/minecraft/client/entity/AbstractClientPlayer;rotationPitch:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70125_A:F",
+      "Lnet/minecraft/client/entity/AbstractClientPlayer;getLook(F)Lnet/minecraft/util/math/Vec3d;": "Lnet/minecraft/client/entity/AbstractClientPlayer;func_70676_i(F)Lnet/minecraft/util/math/Vec3d;"
+    }
+  },
+  "data": {
+    "searge": {
+      "dev/rotatefix/mixin/MixinEntityPlayerSP": {
+        "onUpdateWalkingPlayer": "Lnet/minecraft/client/entity/EntityPlayerSP;func_175161_p()V",
+        "Lnet/minecraft/client/entity/EntityPlayerSP;getEntityBoundingBox()Lnet/minecraft/util/math/AxisAlignedBB;": "Lnet/minecraft/client/entity/EntityPlayerSP;func_174813_aQ()Lnet/minecraft/util/math/AxisAlignedBB;"
+      },
+      "dev/rotatefix/mixin/MixinRenderLivingBase": {
+        "doRender(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderLivingBase;func_76986_a(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V",
+        "Lnet/minecraft/entity/EntityLivingBase;prevRenderYawOffset:F": "Lnet/minecraft/entity/EntityLivingBase;field_70760_ar:F",
+        "Lnet/minecraft/entity/EntityLivingBase;renderYawOffset:F": "Lnet/minecraft/entity/EntityLivingBase;field_70761_aq:F",
+        "Lnet/minecraft/entity/EntityLivingBase;prevRotationYawHead:F": "Lnet/minecraft/entity/EntityLivingBase;field_70758_at:F",
+        "Lnet/minecraft/entity/EntityLivingBase;rotationYawHead:F": "Lnet/minecraft/entity/EntityLivingBase;field_70759_as:F",
+        "Lnet/minecraft/entity/EntityLivingBase;prevRotationPitch:F": "Lnet/minecraft/entity/EntityLivingBase;field_70127_C:F",
+        "Lnet/minecraft/entity/EntityLivingBase;rotationPitch:F": "Lnet/minecraft/entity/EntityLivingBase;field_70125_A:F"
+      },
+      "dev/rotatefix/mixin/MixinLayerCape": {
+        "doRenderLayer(Lnet/minecraft/client/entity/AbstractClientPlayer;FFFFFFF)V": "Lnet/minecraft/client/renderer/entity/layers/LayerCape;func_177141_a(Lnet/minecraft/client/entity/AbstractClientPlayer;FFFFFFF)V",
+        "Lnet/minecraft/client/entity/AbstractClientPlayer;prevRenderYawOffset:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70760_ar:F",
+        "Lnet/minecraft/client/entity/AbstractClientPlayer;renderYawOffset:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70761_aq:F"
+      },
+      "dev/rotatefix/mixin/MixinRenderPlayer": {
+        "doRender(Lnet/minecraft/client/entity/AbstractClientPlayer;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderPlayer;func_76986_a(Lnet/minecraft/client/entity/AbstractClientPlayer;DDDFF)V",
+        "Lnet/minecraft/client/renderer/entity/RenderLivingBase;doRender(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V": "Lnet/minecraft/client/renderer/entity/RenderLivingBase;func_76986_a(Lnet/minecraft/entity/EntityLivingBase;DDDFF)V",
+        "applyRotations(Lnet/minecraft/client/entity/AbstractClientPlayer;FFF)V": "Lnet/minecraft/client/renderer/entity/RenderPlayer;func_77043_a(Lnet/minecraft/client/entity/AbstractClientPlayer;FFF)V",
+        "Lnet/minecraft/client/entity/AbstractClientPlayer;rotationPitch:F": "Lnet/minecraft/client/entity/AbstractClientPlayer;field_70125_A:F",
+        "Lnet/minecraft/client/entity/AbstractClientPlayer;getLook(F)Lnet/minecraft/util/math/Vec3d;": "Lnet/minecraft/client/entity/AbstractClientPlayer;func_70676_i(F)Lnet/minecraft/util/math/Vec3d;"
+      }
+    },
+    "notch": {
+      "dev/rotatefix/mixin/MixinEntityPlayerSP": {
+        "onUpdateWalkingPlayer": "Lbud;N()V",
+        "Lnet/minecraft/client/entity/EntityPlayerSP;getEntityBoundingBox()Lnet/minecraft/util/math/AxisAlignedBB;": "Lbud;bw()Lbhb;"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+3arthh4ckConfig: rotatefix.json
+3arthh4ckVanilla: false
+

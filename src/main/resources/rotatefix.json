@@ -1,0 +1,5 @@
+{
+  "name": "FutureRotateCompatibility",
+  "mainClass": "dev.rotatefix.FutureRotateCompatibility",
+  "mixinConfig": "mixins.rotatefix.json"
+}

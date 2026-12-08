@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+}
+
+def earthJar = providers.gradleProperty('earthJar').orElse('libs/3arthh4ck-1.8.5-release.jar')
+def minecraftSrgJar = providers.gradleProperty('minecraftSrgJar').orElse('libs/01-mc_srg.jar')
+
+dependencies {
+    compileOnly files(earthJar, minecraftSrgJar)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 8
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+
+tasks.named('jar') {
+    archiveFileName = 'future-rotate-compatibility.jar'
+    manifest.from('src/main/resources/META-INF/MANIFEST.MF')
+}

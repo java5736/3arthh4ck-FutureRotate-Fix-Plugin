@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "dev.rotatefix.mixin",
+  "refmap": "mixins.rotatefix.refmap.json",
+  "priority": 900,
+  "mixinPriority": 900,
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinEntityPlayerSP",
+    "MixinLayerCape",
+    "MixinRenderLivingBase",
+    "MixinRenderPlayer",
+    "MixinRotationManager"
+  ]
+}
